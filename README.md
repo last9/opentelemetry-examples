@@ -170,6 +170,12 @@ Pre-configured collector setups for common use cases:
 | Oracle | Oracle DB monitoring |
 | YACE Metrics | AWS CloudWatch exporter |
 
+### GPU & AI Infrastructure (`gpu-telemetry/`)
+
+| Directory | Description |
+|-----------|-------------|
+| [`gpu-telemetry/`](./gpu-telemetry/) | Kubernetes and Slurm GPU telemetry using [l9gpu](https://github.com/last9/gpu-telemetry) (NVIDIA, AMD, Intel Gaudi) with pod and job workload attribution |
+
 ### Migration Guides
 
 | Directory | Description |
@@ -212,7 +218,7 @@ Pre-configured collector setups for common use cases:
 - [Elixir Phoenix](https://last9.io/docs/integrations/frameworks/elixir/phoenix/)
 
 **Cloud & Infrastructure**
-- [AWS Lambda](https://last9.io/docs/integrations/cloud-providers/aws-lambda/) ・ [AWS ECS](https://last9.io/docs/integrations/containers-and-k8s/aws-ecs/) ・ [Kubernetes](https://last9.io/docs/integrations/containers-and-k8s/kubernetes-cluster-monitoring/)
+- [AWS Lambda](https://last9.io/docs/integrations/cloud-providers/aws-lambda/) ・ [AWS ECS](https://last9.io/docs/integrations/containers-and-k8s/aws-ecs/) ・ [Kubernetes](https://last9.io/docs/integrations/containers-and-k8s/kubernetes-cluster-monitoring/) ・ [GPU Telemetry](https://last9.io/docs/integrations/gpu-telemetry/)
 
 **Messaging & Databases**
 - [Kafka](https://last9.io/docs/integrations/messaging/kafka/) ・ [Fluent Bit](https://last9.io/docs/integrations/observability/fluent-bit/)
